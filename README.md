@@ -1,100 +1,47 @@
+FashionVision – Fashion Image Classification
 
-# Fashion Item Classification using Deep Learning
+📌 Project Overview
 
-## Project Overview
+FashionVision is a Deep Learning project designed to classify fashion images into different clothing categories using Convolutional Neural Networks (CNNs). The project applies image preprocessing, neural network training, and model evaluation to recognize clothing patterns and automatically classify fashion items.
 
-Fashion Item Classification is a deep learning project that identifies
-fashion items from images using a neural network.
+🎯 Project Objectives
 
-The model is trained using the Fashion-MNIST dataset and classifies
-images into 10 clothing categories.
+Develop an image classification model for fashion items.
 
-## Technologies Used
+Understand image preprocessing techniques.
 
-- Python
-- TensorFlow
-- Keras
-- NumPy
-- Matplotlib
-- Streamlit
-- Pillow
+Apply CNN architecture for image feature extraction.
 
-## Dataset
+Train a deep learning model using image datasets.
 
-Fashion-MNIST contains 70,000 grayscale clothing images.
+Evaluate classification performance.
 
-- 60,000 training images
-- 10,000 testing images
-- Image size: 28 x 28 pixels
-- Number of classes: 10
+✨ Key Features
 
-## Fashion Categories
+Image Preprocessing: Resize, normalize, and prepare images for training.
 
-1. T-shirt / Top
-2. Trouser
-3. Pullover
-4. Dress
-5. Coat
-6. Sandal
-7. Shirt
-8. Sneaker
-9. Bag
-10. Ankle boot
+Dataset Preparation: Organize fashion images into appropriate categories.
 
-## Project Structure
+CNN Architecture: Extract image features using convolutional neural networks.
 
-FashionItemClassification/
-- app.py
-- model.py
-- train.py
-- fashion_model.keras
-- requirements.txt
-- README.md
-- .gitignore
+Model Training: Train the deep learning model using labeled images.
 
-## Installation
+Image Classification: Predict clothing categories from input images.
 
-Install the required libraries:
+Model Evaluation: Evaluate performance using accuracy and loss metrics.
 
-pip install -r requirements.txt
+🛠️ Technologies Used
 
-## Train the Model
+Programming Language: Python
 
-Run:
+Deep Learning: TensorFlow, Keras
 
-python train.py
+Neural Networks: Convolutional Neural Networks (CNN)
 
-The model will be trained and saved as:
+Data Processing: NumPy, Pandas
 
-fashion_model.keras
+Data Visualization: Matplotlib
 
-## Run the Application
+Development Environment: Jupyter Notebook, VS Code
 
-Run the Streamlit application:
-
-streamlit run app.py
-
-Open the local URL displayed in the terminal.
-
-## Features
-
-- Fashion image classification
-- Deep learning neural network
-- Image upload interface
-- Prediction confidence
-- Class probability visualization
-
-## Learning Outcomes
-
-- Understanding neural networks
-- Dataset loading and preprocessing
-- Image normalization
-- Model training and evaluation
-- Saving and loading trained models
-- Building a Streamlit application
-
-## Disclaimer
-
-The model is trained on Fashion-MNIST images.
-Predictions on real-world clothing photographs may be inaccurate
-because real images differ from the training dataset.
+Version Control: Git, GitHub
